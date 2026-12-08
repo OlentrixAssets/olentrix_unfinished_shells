@@ -2,7 +2,7 @@
 
 Twelve places in GTA V you can walk into, with nothing inside them yet. Every one is an empty room with working doors, real windows and a bit of light. Furnish them however you like.
 
-These are shells, not finished interiors. They were built and checked offline, but none of them has been walked through in game yet, so expect rough edges: a door that swings the wrong way, a light that is too dim, a corner you can see through. If you find one, you know where to find me.
+These are shells, not finished interiors. Every one of them has been checked, but none of them is perfect and they all still need work. They will be updated slowly over time. Until then expect rough edges: a door that swings the wrong way, a light that is too dim, a corner you can see through. If you find one, you know where to find me.
 
 ## Installation
 
