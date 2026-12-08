@@ -34,29 +34,55 @@ The coordinates are a spot just outside the front door, on the ground, facing it
 
 ## What each one is
 
+The pictures are preview renders of each shell from the inside, not screenshots from the game. They show the empty room as built, in plain light.
+
 **Rockford church.** The whole nave. Double door in the west gable, three arched doors on the south side, ten windows. The east door and the north chapel block stay closed.
+
+![Rockford church](images/rockford_church.jpg)
 
 **Vespucci center.** A one storey block with a glass double door and a row of slot windows along the walls. The front step is a ramp.
 
+![Vespucci center](images/vespucci_center.jpg)
+
 **Desert market.** A derelict market with a single front door set back in a recess and two front windows opened up. The other windows stay boarded.
+
+![Desert market](images/desert_market.jpg)
 
 **Beach strip.** Four units of the garage row, with eleven tilting garage doors.
 
+![Beach strip](images/beach_strip.jpg)
+
 **Golf clubhouse.** The ground floor of the clubhouse with a sunken lobby and six steps at the west door. The game has two versions of this building and both are covered.
+
+![Golf clubhouse](images/golf_clubhouse.jpg)
 
 **Paleto fire station.** Four rooms on the ground floor and the tilting bay doors. The upper floor, the hose tower and the roof terrace are not built.
 
+![Paleto fire station](images/paleto_fire.jpg)
+
 **Sandy fire station.** Three halls, the main bay, the crew room and the garage, with lifting bay doors. `olentrix_sandy_fire_clean` is optional: it takes out the props, decals and ground the game leaves inside the halls and in front of the doors. Run both together.
+
+![Sandy fire station](images/sandy_fire.jpg)
 
 **Grapeseed barn.** The barn hall behind its big walk-in doors.
 
+![Grapeseed barn](images/grapeseed_barn.jpg)
+
 **Grapeseed farmhouse.** The house with walk-in doors and steps at each door. A small `client.lua` hides the bushes and weeds that grow through the steps and floor.
+
+![Grapeseed farmhouse](images/grapeseed_farmhouse.jpg)
 
 **Grapeseed feed store.** A long store with two steel doors, two lifting gable doors and eleven windows. It needs `olentrix_grapeseed_farmhouse` running next to it, because that resource carries the shared occluder file.
 
+![Grapeseed feed store](images/grapeseed_feedstore.jpg)
+
 **Nudist camp.** The cult camp: seven cabins and huts, the barn's ground floor and the main house. 21 doors, 41 windows and timber floors in the cabins. Do not run this next to another map of the same camp.
 
+![Nudist camp](images/nudist_camp.jpg)
+
 **Vinewood compound.** Two huts in the fenced compound above the Vinewood sign, one long and one small.
+
+![Vinewood compound](images/vinewood_compound.jpg)
 
 ## Good to know
 
